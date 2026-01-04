@@ -1,0 +1,15 @@
+{
+  "agent_name": "Resume Chat Agent",
+  "agent_id": "695af9606363be71980ed687",
+  "test_message": "What are your main technical skills?",
+  "expected_purpose": "Provide resume-based answers",
+  "timestamp": "2026-01-04T23:36:10.604434",
+  "is_valid_json": false,
+  "validation_errors": [
+    "Response is not valid JSON: Invalid control character at: line 4 column 63 (char 101)"
+  ],
+  "actual_response": {
+    "raw_text": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"message\": \"The main technical skills highlighted include:\n\n- QA & Testing: Manual Testing, Functional Testing, Regression Testing, API Testing, Mobile Testing, Test Case Documentation, Test Planning, Root Cause Analysis (RCA), UAT, Quality Assurance.\n- Tools & Platforms: Postman, Qase (Test Management), JIRA, Git, GitHub/GitLab, Cloudinary, Stripe, MS Office.\n- Development: React.js, Node.js, Express.js, JavaScript, HTML5, CSS3, Tailwind CSS, Full-Stack Development, RESTful APIs.\n- Automation: Automated Testing, Scripting (Conceptual), Web Testing, API Automation.\n- Methodologies: Agile, Scrum, Cross-Functional Collaboration, Software Development Life Cycle (SDLC).\n\nThese skills demonstrate expertise in both software quality assurance and full-stack web development.\",\n    \"sources\": [\"Technical Skills section\", \"Summary section\"],\n    \"confidence\": 0.97,\n    \"related_topics\": [\"QA & Testing\", \"Full-Stack Development\", \"Automation\", \"Agile Methodology\"]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Resume Chat Agent\",\n    \"timestamp\": \"2024-06-09T19:50:32Z\"\n  }\n}"
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"message\": \"The main technical skills highlighted include:\n\n- QA & Testing: Manual Testing, Functional Testing, Regression Testing, API Testing, Mobile Testing, Test Case Documentation, Test Planning, Root Cause Analysis (RCA), UAT, Quality Assurance.\n- Tools & Platforms: Postman, Qase (Test Management), JIRA, Git, GitHub/GitLab, Cloudinary, Stripe, MS Office.\n- Development: React.js, Node.js, Express.js, JavaScript, HTML5, CSS3, Tailwind CSS, Full-Stack Development, RESTful APIs.\n- Automation: Automated Testing, Scripting (Conceptual), Web Testing, API Automation.\n- Methodologies: Agile, Scrum, Cross-Functional Collaboration, Software Development Life Cycle (SDLC).\n\nThese skills demonstrate expertise in both software quality assurance and full-stack web development.\",\n    \"sources\": [\"Technical Skills section\", \"Summary section\"],\n    \"confidence\": 0.97,\n    \"related_topics\": [\"QA & Testing\", \"Full-Stack Development\", \"Automation\", \"Agile Methodology\"]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Resume Chat Agent\",\n    \"timestamp\": \"2024-06-09T19:50:32Z\"\n  }\n}"
+}

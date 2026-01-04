@@ -1,0 +1,43 @@
+{
+  "agent_name": "Resume Chat Agent",
+  "agent_id": "695af9606363be71980ed687",
+  "agent_purpose": "Resume chatbot assistant",
+  "description": "Chat responses with message content, resume sources cited, confidence level, and related topics for follow-up questions",
+  "response_schema": {
+    "status": "string (success|error)",
+    "result": {
+      "response": "string",
+      "action_taken": "string (optional)",
+      "data": "object (optional, any structured data)",
+      "suggestions": [
+        "string (optional)"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string (ISO)"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "response": "I've completed the task you requested",
+      "action_taken": "Processed the input and generated output",
+      "data": {
+        "key": "value"
+      },
+      "suggestions": [
+        "You might also want to try X"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Resume Chat Agent",
+      "timestamp": "2025-01-15T10:30:00Z"
+    }
+  },
+  "actual_test_response": {
+    "raw_text": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"message\": \"The main technical skills highlighted include:\n\n- QA & Testing: Manual Testing, Functional Testing, Regression Testing, API Testing, Mobile Testing, Test Case Documentation, Test Planning, Root Cause Analysis (RCA), UAT, Quality Assurance.\n- Tools & Platforms: Postman, Qase (Test Management), JIRA, Git, GitHub/GitLab, Cloudinary, Stripe, MS Office.\n- Development: React.js, Node.js, Express.js, JavaScript, HTML5, CSS3, Tailwind CSS, Full-Stack Development, RESTful APIs.\n- Automation: Automated Testing, Scripting (Conceptual), Web Testing, API Automation.\n- Methodologies: Agile, Scrum, Cross-Functional Collaboration, Software Development Life Cycle (SDLC).\n\nThese skills demonstrate expertise in both software quality assurance and full-stack web development.\",\n    \"sources\": [\"Technical Skills section\", \"Summary section\"],\n    \"confidence\": 0.97,\n    \"related_topics\": [\"QA & Testing\", \"Full-Stack Development\", \"Automation\", \"Agile Methodology\"]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Resume Chat Agent\",\n    \"timestamp\": \"2024-06-09T19:50:32Z\"\n  }\n}"
+  },
+  "test_timestamp": "2026-01-04T23:36:10.605122",
+  "test_passed": false
+}
